@@ -1,5 +1,5 @@
 # Mixdog 공유 페이지
 
 <!-- pages-list:start -->
-아직 올린 페이지가 없어요.
+- [공유 페이지 사용 안내](./guide/) · 2026-12-06
 <!-- pages-list:end -->
